@@ -1,0 +1,33 @@
+{
+  "name": "cinematic",
+  "description": "Cinematic style with film grain and muted colors",
+  "caption": {
+    "theme": "retro",
+    "animation": "typewriter",
+    "y_position": 0.82
+  },
+  "transitions": ["cross_dissolve", "film_burn", "match_cut"],
+  "transition_duration": 0.2,
+  "color_grade": {
+    "contrast": 1.1,
+    "brightness": 0.95,
+    "saturation": 0.85,
+    "vignette": true,
+    "grain": true
+  },
+  "audio": {
+    "music_volume": 0.12,
+    "voice_boost": 1.2,
+    "ducking_level": 0.08,
+    "eq": "warm",
+    "reverb": "hall",
+    "beat_sync": false
+  },
+  "scene_preferences": {
+    "rapid_cuts_ratio": 0.1,
+    "full_face_ratio": 0.3,
+    "split_ratio": 0.3,
+    "use_emoji": false,
+    "lower_third_style": "slide_up"
+  }
+}

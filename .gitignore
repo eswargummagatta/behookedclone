@@ -1,0 +1,41 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Temp files
+temp/
+*.tmp
+*.temp
+
+# Build artifacts
+*.mp4
+!input.mp4
+!output_behooked.mp4
+!final_rendered_output.mp4
+/tmp/reels_build/
+/tmp/screenshots/
+/tmp/broll_*.mp4
+/tmp/pill_*.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,31 @@
+{
+  "name": "energetic",
+  "description": "Fast-paced energetic style with neon accents",
+  "caption": {
+    "theme": "neon",
+    "animation": "bounce",
+    "y_position": 0.78
+  },
+  "transitions": ["glitch", "whip", "speed_ramp", "cross_dissolve"],
+  "transition_duration": 0.1,
+  "color_grade": {
+    "contrast": 1.3,
+    "brightness": 1.15,
+    "saturation": 1.4
+  },
+  "audio": {
+    "music_volume": 0.2,
+    "voice_boost": 1.4,
+    "ducking_level": 0.04,
+    "eq": "crisp",
+    "reverb": "plate",
+    "beat_sync": true
+  },
+  "scene_preferences": {
+    "rapid_cuts_ratio": 0.5,
+    "full_face_ratio": 0.15,
+    "split_ratio": 0.15,
+    "use_emoji": true,
+    "lower_third_style": "flip"
+  }
+}

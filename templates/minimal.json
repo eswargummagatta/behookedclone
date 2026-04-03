@@ -1,0 +1,31 @@
+{
+  "name": "minimal",
+  "description": "Clean minimal style, no decorations",
+  "caption": {
+    "theme": "minimal",
+    "animation": "slide_fade",
+    "y_position": 0.85
+  },
+  "transitions": ["cross_dissolve"],
+  "transition_duration": 0.15,
+  "color_grade": {
+    "contrast": 1.0,
+    "brightness": 1.0,
+    "saturation": 1.0
+  },
+  "audio": {
+    "music_volume": 0.1,
+    "voice_boost": 1.3,
+    "ducking_level": 0.1,
+    "eq": "broadcast",
+    "reverb": "room",
+    "beat_sync": false
+  },
+  "scene_preferences": {
+    "rapid_cuts_ratio": 0.0,
+    "full_face_ratio": 0.5,
+    "split_ratio": 0.3,
+    "use_emoji": false,
+    "lower_third_style": "pop"
+  }
+}

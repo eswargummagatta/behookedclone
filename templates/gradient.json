@@ -1,0 +1,31 @@
+{
+  "name": "professional",
+  "description": "Balanced professional style for business content",
+  "caption": {
+    "theme": "bold",
+    "animation": "pop",
+    "y_position": 0.78
+  },
+  "transitions": ["cross_dissolve", "zoom", "match_cut"],
+  "transition_duration": 0.15,
+  "color_grade": {
+    "contrast": 1.15,
+    "brightness": 1.05,
+    "saturation": 1.1
+  },
+  "audio": {
+    "music_volume": 0.12,
+    "voice_boost": 1.3,
+    "ducking_level": 0.07,
+    "eq": "broadcast",
+    "reverb": "room",
+    "beat_sync": false
+  },
+  "scene_preferences": {
+    "rapid_cuts_ratio": 0.15,
+    "full_face_ratio": 0.35,
+    "split_ratio": 0.35,
+    "use_emoji": false,
+    "lower_third_style": "slide_left"
+  }
+}

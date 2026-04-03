@@ -1,0 +1,24 @@
+# Existing
+openai-whisper
+groq
+requests
+pillow
+moviepy
+python-dotenv
+playwright
+
+# Beat & Audio Analysis
+librosa>=0.10.0
+scipy>=1.11.0
+numpy>=1.24.0
+
+# Semantic Search
+sentence-transformers>=2.2.0
+torch>=2.0.0
+
+# Advanced Video Processing
+opencv-python>=4.8.0
+numba>=0.58.0
+
+# Configuration
+pyyaml>=6.0
